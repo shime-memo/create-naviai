@@ -1,0 +1,11 @@
+﻿{
+  "name": "create-naviai",
+  "version": "1.0.0",
+  "description": "Generate NaviAI project with one command",
+  "bin": {
+    "create-naviai": "create-naviai.js"
+  },
+  "dependencies": {
+    "firebase": "^10.0.0"
+  }
+}
